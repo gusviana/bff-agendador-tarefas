@@ -13,7 +13,8 @@ import java.util.List;
 
 @Service
 @RequiredArgsConstructor
-public class TarefasService {
+public class
+TarefasService {
 
     private final TarefasClient tarefasClient;
 
